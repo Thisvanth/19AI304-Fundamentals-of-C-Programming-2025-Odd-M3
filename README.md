@@ -54,7 +54,8 @@ int main() {
 }
 ```
 # Output:
-![alt text](image.png)
+<img width="1198" height="722" alt="image" src="https://github.com/user-attachments/assets/91e7b3ab-4ff6-425f-82ca-a213eadb7eca" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
