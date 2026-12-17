@@ -362,7 +362,7 @@ int main() {
 }
 ```
 # Output:
-![alt text](image-4.png)
+![alt text](image-4.png) 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
